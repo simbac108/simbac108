@@ -1,5 +1,3 @@
-## George Chidyagwai
-
 Computational scientist — CFD, multiphysics modeling, congenital heart disease.
 
 📝 **Research blog:** [simbac108.github.io](https://simbac108.github.io)  
