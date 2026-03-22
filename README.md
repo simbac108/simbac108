@@ -5,4 +5,4 @@ Computational scientist — CFD, multiphysics modeling, congenital heart disease
 — Coronary artery anomalies and sudden cardiac death  
 — Ventilator splitting during COVID-19  
 
-💼 Currently: Technical System Owner @ California Air Resources Board  
+
